@@ -41,6 +41,10 @@
 
 <a href="https://github.com/antonshkelll/Subly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/subly-dark.svg"><img src="assets/subly-light.svg" width="100%" alt="Subly — трекер подписок для Android"></picture></a>
 
+<a href="https://github.com/antonshkelll/autocad-msp-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/autocad-dark.svg"><img src="assets/autocad-light.svg" width="100%" alt="AutoCAD MSP Manager"></picture></a>
+
+<sub><a href="https://github.com/antonshkelll/autocad-msp-manager/releases/latest/download/AutoCAD-MSP-Manager.exe">Скачать установщик</a> · <a href="https://github.com/antonshkelll/autocad-msp-manager/blob/main/docs/guide.md">Инструкция для заказчика</a></sub>
+
 <a href="https://github.com/antonshkelll/sbp-economics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sbp-dark.svg"><img src="assets/sbp-light.svg" width="100%" alt="Экономика быстрого платежа — исследование СБП и цифрового рубля"></picture></a>
 
 <sub><a href="https://antonshkelll.github.io/sbp-economics/">Калькулятор: сколько ваш бизнес платит за приём денег</a> · <a href="https://github.com/antonshkelll/sbp-economics/tree/main/research">исследование</a> · <a href="https://github.com/antonshkelll/sbp-economics/tree/main/presentation">презентация</a></sub>
